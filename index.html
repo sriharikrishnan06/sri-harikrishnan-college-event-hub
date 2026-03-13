@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>College Event Hub</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+
+<nav class="navbar">
+
+<h2 class="logo">EventHub</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#events">Events</a></li>
+<li><a href="#register">Register</a></li>
+</ul>
+
+</nav>
+
+
+
+<section class="hero" id="home">
+
+<h1>College Event Hub</h1>
+
+<p>Discover exciting college events and register instantly</p>
+
+<button onclick="scrollEvents()">Explore Events</button>
+
+</section>
+
+
+
+<section class="events-section" id="events">
+
+<h2>Upcoming Events</h2>
+
+<div class="events-container" id="eventsContainer"></div>
+
+</section>
+
+
+
+<section class="register-section" id="register">
+
+<h2 class="section-title">Event Registration</h2>
+
+<div class="form-container">
+
+<form id="form">
+
+<div class="input-group">
+<input type="text" id="name" required>
+<label>Full Name</label>
+</div>
+
+<div class="input-group">
+<input type="email" id="email" required>
+<label>Email Address</label>
+</div>
+
+<div class="input-group">
+<input type="text" id="phone" required>
+<label>Phone Number</label>
+</div>
+
+<div class="input-group">
+<input type="text" id="college" required>
+<label>College Name</label>
+</div>
+
+
+<select id="department">
+<option value="">Select Department</option>
+<option>CSE</option>
+<option>IT</option>
+<option>ECE</option>
+<option>EEE</option>
+<option>MECH</option>
+</select>
+
+
+<select id="year">
+<option value="">Select Year</option>
+<option>1st Year</option>
+<option>2nd Year</option>
+<option>3rd Year</option>
+<option>4th Year</option>
+</select>
+
+
+<select id="eventSelect"></select>
+
+
+<label class="checkbox">
+<input type="checkbox" id="agree">
+I confirm the above details are correct
+</label>
+
+
+<button type="submit" class="register-btn">
+Register Now
+</button>
+
+<p id="successMessage"></p>
+
+</form>
+
+</div>
+
+</section>
+
+
+
+<div class="modal" id="modal">
+
+<div class="modal-content">
+
+<span id="close">&times;</span>
+
+<h2 id="eventTitle"></h2>
+
+<div class="event-info">
+
+<p id="eventDate"></p>
+<p id="eventDesc"></p>
+<p id="eventVenue"></p>
+<p id="eventTime"></p>
+<p id="eventOrg"></p>
+
+</div>
+
+<button onclick="scrollEvents()" class="modal-btn">
+Register for Event
+</button>
+
+</div>
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
